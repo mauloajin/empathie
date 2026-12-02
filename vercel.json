@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://empathie-nishitenma.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
